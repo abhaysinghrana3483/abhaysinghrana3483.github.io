@@ -104,13 +104,54 @@ body:has(#paper-dialog[open])>.header,body:has(#paper-dialog[open])>.layout,body
 [data-theme=light] .paper-sheet a,[data-theme=light] .paper-sheet #detail-status{color:#145c89}
 [data-theme=light] .paper-actions a,[data-theme=light] .paper-actions button{background:#ecf5fb;color:#234f6c;border-color:#9ab9ce}
 @media print{[data-theme=light] .profile,[data-theme=light] .card,[data-theme=light] .contact{background:white;box-shadow:none}}
+
+/* Touch-first portrait: the bubble has a dedicated space, never covers the face. */
+.mobile-portrait-tip{display:none}
+.profile-portrait{touch-action:none;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+@media(max-width:850px),(pointer:coarse){
+  .profile{display:flex;flex-direction:column;align-items:center;text-align:center;gap:8px;padding:18px 18px 20px}
+  .profile h2{font-size:1.45rem;margin:2px 0 0}.profile .role{margin:0;font-size:.93rem;line-height:1.55}
+  .profile .location{font-size:.85rem;line-height:1.5}.profile .tag{margin:3px 0 0}
+  .profile-links{justify-content:center;width:100%;gap:5px 14px;margin-top:3px;padding-top:11px}
+  .profile-links a{padding:8px 4px;font-size:.91rem}
+  .portrait-wrap{position:relative;display:flex;align-items:center;flex-direction:column;width:100%;height:auto;margin:0;padding-top:68px;isolation:isolate}
+  .portrait-wrap .profile-portrait{width:132px;height:132px;flex:none}
+  .mobile-portrait-tip{display:flex;position:absolute;top:1px;left:50%;translate:-50% 0;width:min(100%,260px);height:60px;align-items:center;justify-content:center;text-align:center;margin:0;padding:6px 12px;font-size:.78rem;line-height:1.35;color:var(--muted)}
+  .portrait-wrap:has(.thought-bubble:not([hidden])) .mobile-portrait-tip{visibility:hidden}
+  .thought-bubble{position:absolute;top:1px;bottom:auto;left:50%;translate:-50% 0;width:min(100%,260px);max-width:none;padding:8px 11px;border-radius:15px;font-size:.78rem;line-height:1.32;font-weight:600;white-space:normal;overflow-wrap:anywhere;min-height:42px;height:auto;max-height:none;overflow:visible;box-shadow:0 4px 14px #0004}
+  .thought-bubble:before{left:calc(50% - 4px);bottom:-8px}.thought-bubble:after{left:calc(50% + 1px);bottom:-13px}
+  .layout{padding:17px 16px 20px;gap:18px}.bar{padding:9px 14px;gap:5px 8px}.header-controls{gap:6px}
+  .brand{font-size:.91rem}.brand span{font-size:1rem;margin-right:5px}
+  .theme-toggle,.header-controls .motion{min-height:36px;font-size:.75rem;padding:6px 8px}
+  nav{gap:6px;scrollbar-width:thin;scroll-padding-inline:8px;padding-bottom:2px;overscroll-behavior-x:contain}
+  nav a{display:flex;align-items:center;min-height:38px;padding:0 9px;border-radius:5px;font-size:.84rem}
+  .hero{min-height:auto;padding:16px 0 24px}.hero h1{font-size:clamp(2.4rem,9.3vw,3.8rem)}.hero p{font-size:1.03rem;line-height:1.62}
+  .actions{gap:8px}.btn{min-height:44px;padding:10px 13px}.filters .filter{min-height:42px}
+  .paper-title{line-height:1.5}.paper-view{min-height:42px;padding:9px 12px;margin:8px 0 0}.copy{min-height:40px}
+  .paper-sheet{padding:20px 16px}#paper-dialog{width:min(94vw,840px);max-height:88dvh}.detail-toolbar button{min-height:40px}
+  section{scroll-margin-top:115px;margin:36px 0}.section-head{gap:9px}.card{padding:17px}.network .card{min-height:auto}
+  .metrics{gap:12px;padding:17px 0}.metric{padding-right:11px}.metric b{font-size:1.65rem}.metric span{font-size:.76rem}
+  .contact{padding:18px}.credits{padding:16px}
+}
+@media(max-width:360px){.bar{padding:7px 10px}.brand{font-size:.8rem}.brand span{display:none}.theme-toggle,.header-controls .motion{font-size:.7rem;padding:5px}.layout{padding-inline:12px}.portrait-wrap{padding-top:77px}.thought-bubble{font-size:.75rem}.hero h1{font-size:2.25rem}}
+@media print{.mobile-portrait-tip{display:none!important}}
+
+@media(max-width:520px){
+  .brand span{display:none}.brand{font-size:.88rem}
+  .bar{padding:8px 12px;gap:5px}.header-controls{gap:4px}
+  .theme-toggle,.header-controls .motion{padding:5px 7px;min-height:36px}
+  .bar nav{flex-wrap:wrap;justify-content:center;gap:1px 5px;overflow-x:visible;padding-bottom:0;width:100%}
+  .bar nav a{min-height:34px;padding:0 5px;font-size:.80rem}
+  section{scroll-margin-top:124px}
+}
+@media(max-width:360px){.brand{font-size:.77rem}.bar{padding-inline:8px}.theme-toggle,.header-controls .motion{font-size:.68rem;padding-inline:5px}.bar nav a{font-size:.77rem;padding-inline:4px}}
 </style>
 </head>
 <body><canvas id="lattice" aria-hidden="true"></canvas><a class="skip" href="#content">Skip to content</a>
 <header class="header"><div class="bar"><a class="brand" href="#home"><span>ASR</span> Abhay Singh Rana</a><nav aria-label="Primary"><a href="#about">About</a><a href="#research">Research</a><a href="#skills">Skills</a><a href="#publications">Publications</a><a href="#collaboration">Collaborations</a><a href="#cv">CV</a><a href="#contact">Contact</a></nav><div class="header-controls"><button class="theme-toggle" id="theme-toggle" type="button" aria-label="Light mode" aria-pressed="false"><span class="theme-track" aria-hidden="true"><span class="theme-knob"></span></span><span id="theme-label">Light</span></button><button class="motion" id="motion" aria-pressed="false">Pause atoms</button></div></div></header>
 <div class="layout" id="home">
-<aside class="profile"><div class="portrait-wrap"><div class="portrait profile-portrait" tabindex="0" aria-label="Interactive portrait. Hover to reveal a research thought."><img src="portraits/abhay-profile.png" alt="Abhay Singh Rana wearing a white lab coat" width="1254" height="1254" decoding="async"><canvas class="portrait-motion" aria-hidden="true" hidden></canvas></div><div class="thought-bubble" id="portrait-thought" role="tooltip" hidden></div></div><h2>Abhay Singh Rana</h2><p class="role">Materials &amp; device researcher<br>M.Sc. Physics · Electronics</p><div class="location">Biomaterials and Sensor Laboratory<br>Department of Physics, CCS University<br>Meerut, India</div><span class="tag">Research · Materials science</span><div class="profile-links"><a href="https://orcid.org/0009-0008-0843-0431" target="_blank" rel="noopener">ORCID</a><a href="https://scholar.google.com/citations?user=up6uOgcAAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar</a><a href="https://www.linkedin.com/in/abhay-singh-rana-65433a184/" target="_blank" rel="noopener">LinkedIn</a><a href="#contact">Email me</a></div></aside>
-<main id="content"><div class="hero"><div class="kicker">Hello, curious minds.</div><h1>Engineering materials for <span>intelligent sensing.</span></h1><p>I'm Abhay, a physics researcher exploring the connection between functional nanomaterials, energy harvesting, self-powered sensors and brain-inspired devices.</p><div class="actions"><a class="btn primary" href="#publications">Explore publications</a><a class="btn" href="#cv">Academic CV</a><a class="btn" href="#contact">Get in touch</a></div><p class="field-hint">Move your cursor through the atomic field to break bonds; they re-form when you move away.</p></div>
+<aside class="profile"><div class="portrait-wrap"><div class="portrait profile-portrait" tabindex="0" aria-label="Interactive portrait. Hover or tap to reveal a thought; drag across my face for reactions."><img src="portraits/abhay-profile.png" alt="Abhay Singh Rana wearing a white lab coat" width="1254" height="1254" decoding="async"><canvas class="portrait-motion" aria-hidden="true" hidden></canvas></div><div class="thought-bubble" id="portrait-thought" role="tooltip" hidden></div><p class="mobile-portrait-tip">Tap for a thought · drag my face for reactions</p></div><h2>Abhay Singh Rana</h2><p class="role">Materials &amp; device researcher<br>M.Sc. Physics · Electronics</p><div class="location">Biomaterials and Sensor Laboratory<br>Department of Physics, CCS University<br>Meerut, India</div><span class="tag">Research · Materials science</span><div class="profile-links"><a href="https://orcid.org/0009-0008-0843-0431" target="_blank" rel="noopener">ORCID</a><a href="https://scholar.google.com/citations?user=up6uOgcAAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar</a><a href="https://www.linkedin.com/in/abhay-singh-rana-65433a184/" target="_blank" rel="noopener">LinkedIn</a><a href="#contact">Email me</a></div></aside>
+<main id="content"><div class="hero"><div class="kicker">Hello, curious minds.</div><h1>Engineering materials for <span>intelligent sensing.</span></h1><p>I'm Abhay, a physics researcher exploring the connection between functional nanomaterials, energy harvesting, self-powered sensors and brain-inspired devices.</p><div class="actions"><a class="btn primary" href="#publications">Explore publications</a><a class="btn" href="#cv">Academic CV</a><a class="btn" href="#contact">Get in touch</a></div><p class="field-hint">Move your cursor or tap the atomic field to break bonds; they re-form when you move away.</p></div>
 <div class="metrics"><div class="metric"><b>4</b><span>Published journal articles</span></div><div class="metric"><b>2</b><span>First-author reviews</span></div><div class="metric"><b>1</b><span>Published book chapter</span></div></div>
 <section id="about"><h2>About me</h2><p class="bodycopy">My research brings materials physics and device engineering together. I am especially interested in how interfaces, strain, defects and polarization influence charge transport in semiconductors. My background includes piezoelectric energy harvesting and ratio-controlled metal oxide heterostructures, with a growing focus on low-power, self-powered neuromorphic technologies. I aim to combine synthesis, device fabrication and theoretical modelling to bridge material properties and useful sensing functions.</p></section>
 <section id="research"><div class="section-head"><div><h2>Research interests</h2><p>From atom-scale structure to device-scale function.</p></div></div><div class="grid">
@@ -198,7 +239,7 @@ function draw(now,staticOnly=false){const dt=staticOnly||paused?0:clamp((now-las
 }
 function loop(t){draw(t);if(!paused)frame=requestAnimationFrame(loop);}
 function setMotion(p){paused=p;motion.textContent=p?'Resume atoms':'Pause atoms';motion.setAttribute('aria-pressed',String(p));cancelAnimationFrame(frame);lastT=performance.now();if(p){mouse.active=false;sparks=[];for(const n of nodes){n.shiftX=n.shiftY=0;}for(const b of bonds){b.damage=0;b.shock=0;};draw(lastT,true);}else frame=requestAnimationFrame(loop);}
-addEventListener('resize',resize,{passive:true});addEventListener('pointermove',e=>{mouse={x:e.clientX,y:e.clientY,active:true}},{passive:true});addEventListener('pointerdown',e=>{mouse={x:e.clientX,y:e.clientY,active:true}},{passive:true});addEventListener('pointerup',e=>{if(e.pointerType!=='mouse')mouse.active=false},{passive:true});document.addEventListener('pointerleave',()=>mouse.active=false);addEventListener('blur',()=>mouse.active=false);motion.addEventListener('click',()=>setMotion(!paused));media.addEventListener('change',e=>setMotion(e.matches));resize();setMotion(paused);
+addEventListener('resize',resize,{passive:true});addEventListener('pointermove',e=>{mouse={x:e.clientX,y:e.clientY,active:true}},{passive:true});let touchRelease=0;addEventListener('pointerdown',e=>{clearTimeout(touchRelease);mouse={x:e.clientX,y:e.clientY,active:true}},{passive:true});addEventListener('pointerup',e=>{if(e.pointerType!=='mouse'){clearTimeout(touchRelease);touchRelease=setTimeout(()=>{mouse.active=false},320)}},{passive:true});addEventListener('pointercancel',()=>{clearTimeout(touchRelease);mouse.active=false},{passive:true});document.addEventListener('pointerleave',()=>mouse.active=false);addEventListener('blur',()=>mouse.active=false);motion.addEventListener('click',()=>setMotion(!paused));media.addEventListener('change',e=>setMotion(e.matches));resize();setMotion(paused);
 
 document.querySelectorAll('.filter').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('.filter').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));document.querySelectorAll('.pub').forEach(p=>p.hidden=!(b.dataset.filter==='all'||p.dataset.type.split(' ').includes(b.dataset.filter)));}));
 document.getElementById('printcv').addEventListener('click',()=>print());document.querySelectorAll('.copy').forEach(b=>b.addEventListener('click',async()=>{const output=document.getElementById('toast');try{await navigator.clipboard.writeText(b.dataset.email);output.textContent='Email copied to clipboard.';}catch{output.textContent='Select the email address to copy it.';}}));
@@ -224,7 +265,7 @@ document.getElementById('detail-copy').addEventListener('click',async()=>{if(!se
  const context=surface.getContext('2d',{alpha:false});
  if(!context)return;
  surface.width=surface.height=N;
- let source, output, weights, raf=0, ready=false, active=false;
+ let source, output, weights, raf=0, ready=false, active=false, touchId=null, touchReleaseTimer=0;
  const target={x:0,y:0,p:0,b:0}, pose={x:0,y:0,p:0,b:0};
  const cap=(n,a,b)=>Math.max(a,Math.min(b,n));
  const smooth=(a,b,v)=>{const t=cap((v-a)/(b-a),0,1);return t*t*(3-2*t)};
@@ -301,7 +342,7 @@ document.getElementById('detail-copy').addEventListener('click',async()=>{if(!se
    if(Object.keys(pose).some(k=>Math.abs(target[k]-pose[k])>.0008)||!active)raf=requestAnimationFrame(tick);
  }
  function move(e){
-   if(reduced.matches||e.pointerType==='touch'||!ready)return;
+   if(reduced.matches||!ready||(e.pointerType==='touch'&&e.pointerId!==touchId))return;
    const r=portrait.getBoundingClientRect();
    const x=cap((e.clientX-r.left)/r.width*2-1,-1,1);
    const y=cap((e.clientY-r.top)/r.height*2-1,-1,1);
@@ -313,11 +354,26 @@ document.getElementById('detail-copy').addEventListener('click',async()=>{if(!se
    active=false;for(const k of Object.keys(target))target[k]=0;
    if(ready&&!raf&&!reduced.matches)raf=requestAnimationFrame(tick);
  }
- portrait.addEventListener('pointerenter',move);
+ portrait.addEventListener('pointerenter',e=>{if(e.pointerType!=='touch')move(e)});
+ portrait.addEventListener('pointerdown',e=>{
+   if(e.pointerType!=='touch'||touchId!==null)return;
+   clearTimeout(touchReleaseTimer);touchId=e.pointerId;
+   try{portrait.setPointerCapture(e.pointerId)}catch{}
+   move(e);
+ });
  portrait.addEventListener('pointermove',move);
- portrait.addEventListener('pointerleave',reset);
- portrait.addEventListener('pointercancel',reset);
- window.addEventListener('blur',reset);
+ function endTouch(e){
+   if(e.pointerType==='touch'&&e.pointerId===touchId){
+     touchId=null;
+     try{if(portrait.hasPointerCapture(e.pointerId))portrait.releasePointerCapture(e.pointerId)}catch{}
+     clearTimeout(touchReleaseTimer);if(e.type==='pointerup')touchReleaseTimer=setTimeout(reset,250);else reset();
+   }
+ }
+ portrait.addEventListener('pointerup',endTouch);
+ portrait.addEventListener('lostpointercapture',endTouch);
+ portrait.addEventListener('pointercancel',e=>{if(e.pointerType==='touch')endTouch(e);else reset()});
+ portrait.addEventListener('pointerleave',e=>{if(e.pointerType!=='touch')reset()});
+ window.addEventListener('blur',()=>{clearTimeout(touchReleaseTimer);touchId=null;reset()});
  reduced.addEventListener('change',()=>{if(reduced.matches){cancelAnimationFrame(raf);raf=0;active=false;for(const k of Object.keys(target))target[k]=pose[k]=0;neutral();}});
  window.addEventListener('portfolio-theme',prepare);
  if(img.complete)prepare();else img.addEventListener('load',prepare,{once:true});
@@ -363,8 +419,8 @@ document.getElementById('detail-copy').addEventListener('click',async()=>{if(!se
  portrait.addEventListener('pointerleave',e=>{if(e.pointerType==='touch')return;hover=false;hide()});
  portrait.addEventListener('focus',()=>{focused=true;if(!hover&&!touchOpen)next()});
  portrait.addEventListener('blur',()=>{focused=false;touchOpen=false;hide()});
- portrait.addEventListener('pointerup',e=>{if(e.pointerType!=='touch')return;touchOpen=true;if(!focused)next()});
- document.addEventListener('pointerdown',e=>{if(!portrait.contains(e.target)){touchOpen=false;hide()}});
+ portrait.addEventListener('pointerdown',e=>{if(e.pointerType!=='touch')return;touchOpen=true;next()});
+ document.addEventListener('pointerdown',e=>{if(!portrait.contains(e.target)){touchOpen=false;if(e.pointerType==='touch'){focused=false;portrait.blur()}hide()}});
  portrait.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();next()}else if(e.key==='Escape'){bubble.hidden=true;portrait.removeAttribute('aria-describedby')}});
 })();
 
