@@ -1,0 +1,388 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Abhay Singh Rana — materials science, piezoelectric nanogenerators, sensing and neuromorphic devices. Research portfolio and publications.">
+<title>Abhay Singh Rana | Materials & Device Research</title>
+<style>
+:root{color-scheme:dark;--bg:#081016;--panel:#101e26;--text:#edf5f2;--muted:#a5b9bd;--accent:#8ce5ce;--copper:#e0a67b;--line:#2a4249;--sans:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;--serif:Georgia,"Times New Roman",serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font:16px/1.65 var(--sans);overflow-x:hidden}a{color:var(--accent);text-underline-offset:4px}a:hover{color:white}button{font:inherit;cursor:pointer;color:var(--text)}:focus-visible{outline:2px solid var(--accent);outline-offset:5px}#lattice{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:-1}body:before{content:"";position:fixed;inset:0;background:radial-gradient(ellipse at 80% 5%,#10343970,transparent 58%);z-index:-2}.skip{position:absolute;top:-100px;left:1rem;z-index:100;background:#182f34;padding:.6rem}.skip:focus{top:.5rem}
+.header{position:sticky;top:0;z-index:10;background:#081016ef;border-bottom:1px solid var(--line);backdrop-filter:blur(16px)}.bar{max-width:1190px;margin:auto;display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:15px 26px}.brand{font-weight:700;letter-spacing:.01em;text-decoration:none;color:var(--text);white-space:nowrap}.brand span{color:var(--accent);font-family:monospace;margin-right:8px;font-size:1.15rem}nav{display:flex;gap:20px;flex-wrap:wrap;align-items:center}nav a{font-size:.88rem;text-decoration:none;color:var(--muted);font-weight:600}nav a:hover{color:var(--accent)}.motion{font-size:.78rem;border:1px solid var(--line);border-radius:5px;background:transparent;padding:6px 10px;white-space:nowrap;color:var(--muted)}.layout{max-width:1190px;margin:auto;padding:52px 26px 22px;display:grid;grid-template-columns:260px minmax(0,1fr);gap:48px}.profile{align-self:start;position:sticky;top:100px;padding:24px;border:1px solid var(--line);background:#0e1b22ed;border-radius:12px}.portrait{width:92px;height:92px;display:grid;place-items:center;border:1px solid #67b6ac;border-radius:50%;color:var(--accent);font:35px var(--serif);background:radial-gradient(circle,#2d67647f,transparent 70%);box-shadow:0 0 40px #74e2cf16;margin-bottom:20px}.profile h2{font:1.5rem var(--serif);margin:0;color:var(--text)}.profile .role{color:var(--muted);margin:.5rem 0 1.2rem}.location{font-size:.88rem;color:var(--muted)}.profile-links{display:grid;gap:8px;margin-top:20px;padding-top:15px;border-top:1px solid var(--line)}.profile-links a{font-size:.92rem;text-decoration:none;padding:3px 0}.tag{display:inline-flex;font-size:.84rem;padding:4px 10px;background:#1a3639;border:1px solid #375557;border-radius:20px;color:var(--accent);font-weight:600}.profile .tag{margin:10px 0}
+main{min-width:0}.hero{padding:36px 0 44px;min-height:370px;display:flex;flex-direction:column;justify-content:center;position:relative}.kicker{font-size:.82rem;letter-spacing:.13em;text-transform:uppercase;color:var(--accent);font-weight:700}.hero h1{font:clamp(2.65rem,5.8vw,5.25rem)/1.06 var(--serif);letter-spacing:-.045em;margin:.45em 0 .27em;max-width:790px}.hero h1 span{color:var(--accent)}.hero p{font-size:1.19rem;max-width:660px;color:#c4d7d7;margin:0 0 24px}.actions{display:flex;gap:12px;flex-wrap:wrap}.btn{display:inline-flex;align-items:center;justify-content:center;border:1px solid var(--line);background:#11242a;color:var(--text);text-decoration:none;font-size:.95rem;font-weight:650;padding:11px 17px;border-radius:5px;transition:.2s}.btn:hover{background:#203a40}.btn.primary{background:var(--accent);color:#0b2729;border-color:var(--accent)}.btn.primary:hover{background:#c0f7e8}.metrics{display:flex;gap:22px;flex-wrap:wrap;padding:22px 0;border-block:1px solid var(--line)}.metric{padding-right:20px;border-right:1px solid var(--line)}.metric:last-child{border:0}.metric b{display:block;font:2rem/1.2 var(--serif);color:var(--accent)}.metric span{font-size:.86rem;color:var(--muted)}
+section{scroll-margin-top:90px;margin:50px 0}.section-head{display:flex;align-items:end;justify-content:space-between;gap:1rem;margin-bottom:20px}.section-head h2,section>h2{font:clamp(2rem,4vw,2.7rem)/1.1 var(--serif);margin:0 0 6px;letter-spacing:-.025em}.section-head p{margin:0;color:var(--muted);max-width:640px}.bodycopy{color:#c7d6d5;font-size:1.03rem;max-width:750px}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.card{background:#101c24ee;border:1px solid var(--line);padding:22px;border-radius:9px}.card h3{font-size:1.12rem;margin:9px 0;color:var(--text);line-height:1.4}.card p{color:var(--muted);margin:.4rem 0 0}.symbol{display:inline-flex;align-items:center;justify-content:center;width:42px;height:42px;border-radius:6px;border:1px solid #3d5e60;color:var(--accent);font:1rem monospace;background:#1a3639}.card .eyebrow{font-size:.8rem;color:var(--accent);font-weight:700;text-transform:uppercase;letter-spacing:.06em}.timeline{border-left:1px solid var(--line);margin-left:6px;padding-left:24px}.entry{position:relative;margin:0 0 24px;padding:0 0 10px}.entry:before{content:"";position:absolute;left:-29px;top:10px;width:9px;height:9px;border:1px solid #9ce8d6;border-radius:50%;background:#18443f}.entry small{color:var(--accent);font-weight:700;font-size:.85rem}.entry h3{font-size:1.17rem;margin:4px 0}.entry p{margin:4px 0;color:var(--muted)}.filters{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0}.filter{background:#102028;border:1px solid var(--line);border-radius:5px;padding:7px 11px;font-size:.87rem;color:var(--muted)}.filter[aria-pressed=true]{background:var(--accent);color:#12302d;font-weight:700}.pub{display:grid;grid-template-columns:65px 1fr;gap:18px;border-bottom:1px solid var(--line);padding:20px 0}.pub[hidden]{display:none}.pub .year{color:var(--muted);font:1.15rem var(--serif);padding-top:3px}.pub h3{font-weight:650;font-size:1.19rem;line-height:1.45;margin:0 0 7px}.pub p{margin:5px 0;color:var(--muted);font-size:.94rem}.pub .journal{color:var(--copper);font-weight:600}.pub a{font-weight:600;font-size:.92rem}.pub .tag{font-size:.75rem;margin-left:5px;padding:2px 7px}.network-intro{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0}.country{border:1px solid var(--line);background:#17272d;border-radius:6px;padding:6px 10px;color:var(--muted);font-size:.87rem}.network .card{padding:17px}.network .person{font:1.35rem var(--serif);color:var(--text);margin:4px 0}.network .institution{font-size:.92rem;color:var(--muted)}.network .country-label{font-size:.77rem;text-transform:uppercase;letter-spacing:.08em;color:var(--accent);font-weight:700}.network .card a{font-size:.85rem;display:inline-block;margin-top:9px}.skills{display:flex;flex-wrap:wrap;gap:10px}.skills span{border:1px solid var(--line);padding:7px 12px;border-radius:5px;background:#112028;color:#c9dfdb;font-size:.9rem}.contact{background:linear-gradient(125deg,#173536ee,#102028ee);padding:28px;border:1px solid #355b5a;border-radius:10px}.contact p{color:#cadbd8}.contact-list{display:grid;gap:10px}.contact-row{display:flex;justify-content:space-between;gap:8px;align-items:center;flex-wrap:wrap}.contact-row a{overflow-wrap:anywhere}.copy{border:1px solid #496a6a;background:#10252b;border-radius:4px;font-size:.85rem;padding:5px 10px}.credits{color:var(--muted);font-size:.85rem;max-width:1190px;margin:auto;padding:24px 26px;border-top:1px solid var(--line)}.credits p{margin:0}.small{font-size:.86rem;color:var(--muted)}#toast{min-height:1.4rem;color:var(--accent);font-size:.85rem;margin-top:6px}
+/* Obsidian theme */
+:root{--bg:#000;--panel:#101010;--text:#f5f5f5;--muted:#b4b8bf;--accent:#a5deff;--copper:#f0b78f;--line:#2d3037}
+body:before{background:radial-gradient(ellipse at 78% 10%,rgba(22,29,40,.24),transparent 65%)}
+.header{background:#000000ef}.profile,.card{background:#08090bea;border-color:#292d33}.portrait{background:radial-gradient(circle,#1d3143a0,transparent 73%);border-color:#57738d;box-shadow:0 0 30px #83d5ff15}
+.tag,.symbol{background:#151b22;border-color:#384550;color:var(--accent)}.btn{background:#11151b;border-color:#343a42}.btn:hover{background:#263240}.btn.primary{background:#a5deff;color:#07101b;border-color:#a5deff}.btn.primary:hover{background:#d5efff}.filter{background:#090b0e}.filter[aria-pressed=true]{background:#a5deff;color:#07101b}.country,.skills span{background:#0c0e12;color:#d1d5dc}.contact{background:linear-gradient(120deg,#080a0eeb,#0e141cec);border-color:#303945}.copy{background:#151b24;border-color:#414b59}.entry:before{background:#111923;border-color:#a5deff}.hero p{color:#c9cbd0}.bodycopy{color:#d3d6dc}.hero .field-hint{font-size:.82rem;color:#a9b0bd;margin:16px 0 0;max-width:590px}.profile .tag{font-size:.78rem}.hero h1 span{color:var(--accent)}
+
+ .skills-group{margin:24px 0 30px}.group-title{font-size:1rem;color:var(--accent);font-weight:650;margin:0 0 12px;letter-spacing:.02em}.skill-grid{gap:12px}.skill-card{padding:18px 20px}.skill-card h3{margin:12px 0 6px;font-size:1.1rem}.skill-top{display:flex;gap:10px;justify-content:space-between;align-items:center}.skill-note{font-size:.72rem;color:var(--muted);border:1px solid var(--line);padding:3px 7px;border-radius:4px}.skill-card p{font-size:.94rem}
+@media(max-width:850px){.layout{grid-template-columns:1fr;gap:26px;padding-top:25px}.profile{position:relative;top:0;display:grid;grid-template-columns:70px 1fr;gap:4px 16px;padding:20px}.portrait{width:70px;height:70px;font-size:28px;margin:0;grid-row:span 2}.profile h2{margin:3px 0}.profile .role{margin:0}.profile .tag{grid-column:2;justify-self:start}.profile .location{grid-column:2}.profile-links{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:14px;margin-top:9px}.hero{min-height:300px;padding:20px 0 30px}.bar{flex-wrap:wrap;padding:11px 20px;gap:8px}nav{order:3;width:100%;gap:15px;flex-wrap:nowrap;overflow-x:auto;white-space:nowrap;padding-bottom:4px}.motion{margin-left:auto}section{scroll-margin-top:120px}.layout{padding-inline:20px}}
+@media(max-width:520px){.grid{grid-template-columns:1fr}.metrics{gap:10px}.metric{padding-right:11px}.metric b{font-size:1.65rem}.metric span{font-size:.75rem}.pub{grid-template-columns:1fr;gap:4px}.hero h1{font-size:2.75rem}.hero p{font-size:1.05rem}.section-head{flex-direction:column;align-items:start}.contact{padding:20px}.profile .role{font-size:.9rem}.bar nav a{font-size:.82rem}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}@media print{body{background:white;color:black;font:11pt Arial}#lattice,.header,.actions,.filters,.profile-links,.copy,#toast,.credits{display:none} .layout{display:block;margin:0;padding:0;max-width:none}.profile{position:static;background:white;border:0;padding:0;display:block}.portrait{display:none}.hero{min-height:0;padding:10px 0}.hero h1{font-size:25pt}.hero h1 span,.kicker,.tag,.year,.journal,.entry small,.bodycopy,.profile .role,.profile .location,.card p,.small,.network .institution,.country-label,.contact p,.pub p,.entry p,.section-head p,.metric span,.header a,a,.btn{color:black!important}.card,.contact,.skills span,.metrics{background:white;border-color:#ccc;color:black;break-inside:avoid}.card h3,.network .person,.profile h2,.metric b{color:black}.pub[hidden]{display:grid}section{margin:22px 0}section h2,.section-head h2{font-size:18pt}.pub{break-inside:avoid;padding:10px 0}.pub h3,.entry h3{font-size:12pt}}
+
+.paper-title{font:inherit;background:none;border:0;color:var(--text);padding:0;text-align:left;cursor:pointer;text-decoration:underline;text-decoration-color:#4d687f;text-decoration-thickness:1px;text-underline-offset:4px}.paper-title:hover,.paper-title:focus-visible{color:var(--accent);text-decoration-color:currentColor}.paper-view{display:inline-block;border:1px solid var(--line);background:#141a20;font-size:.83rem;padding:4px 9px;border-radius:4px;color:var(--accent);margin:4px 0 0 8px}.paper-view:hover{background:#21303c}
+#paper-dialog{box-sizing:border-box;background:#fdfdfb;color:#16202b;color-scheme:light;width:min(840px,94vw);max-height:92vh;padding:0;border:0;border-radius:9px;box-shadow:0 24px 110px #000a;overflow:auto;overscroll-behavior:contain}#paper-dialog::backdrop{background:#000b;backdrop-filter:blur(6px)}.detail-toolbar{position:sticky;top:0;z-index:1;background:#141922;color:#e3e9ee;padding:11px 25px;display:flex;align-items:center;justify-content:space-between;gap:1rem;font-size:.75rem;font-weight:700;letter-spacing:.1em}.detail-toolbar button{font-size:.87rem;background:#242f3b;color:#fff;padding:6px 10px;border:1px solid #647281;border-radius:4px;letter-spacing:0}.paper-sheet{padding:35px 42px;font:16px/1.66 Georgia,'Times New Roman',serif}.paper-masthead{border-bottom:2px solid #233c50;padding-bottom:14px;margin-bottom:23px;color:#233c50;display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap}.paper-masthead #detail-journal{font-size:1.2rem;font-weight:bold;max-width:370px}#detail-citation{font:13px/1.5 system-ui;color:#546370}#detail-type{font:600 13px/1.4 system-ui;color:#6f442c;text-transform:uppercase;letter-spacing:.05em}#paper-dialog h2{font:700 clamp(1.45rem,3.5vw,2.1rem)/1.22 Georgia;margin:.65em 0;color:#172636;letter-spacing:-.02em}#detail-authors{font:600 15px/1.7 system-ui;color:#2c4051}#detail-date{font:13px/1.4 system-ui;color:#626e78}.paper-rule{border-top:1px solid #aab2b7;margin:20px 0 16px}.paper-sheet h3{font-size:1.1rem;margin:16px 0 6px;color:#233c50}.paper-sheet p{margin:6px 0 14px}.paper-sheet a{color:#245475;word-break:break-word}.paper-doi{margin:22px 0 10px;font:14px/1.5 system-ui}.paper-actions{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin:14px 0}.paper-actions a,.paper-actions button{font:600 14px/1.4 system-ui;background:#233c50;border:1px solid #233c50;color:white;text-decoration:none;padding:10px 12px;border-radius:4px}.paper-actions button{background:#f8fafb;color:#233c50}.paper-actions a[hidden]{display:none}.paper-note{border-top:1px solid #c8cdd0;padding-top:14px;color:#5b6874;font:13px/1.6 system-ui}.paper-sheet #detail-status{font:13px system-ui;color:#245475;min-height:1em}@media(max-width:600px){.paper-sheet{padding:24px 20px}.detail-toolbar{padding:10px 17px}.paper-view{margin-left:0}.paper-actions a,.paper-actions button{width:100%;text-align:center}}
+@media print{#paper-dialog,.paper-view{display:none!important}.paper-title{color:#111;text-decoration:none}}
+
+.network .card{display:flow-root;min-height:190px}.network .card .faculty-photo{float:right;display:flex;flex-direction:column;align-items:center;gap:2px;margin:0 0 8px 12px;text-decoration:none}.faculty-photo img{object-fit:cover;object-position:center 22%;width:88px;height:102px;border-radius:6px;border:1px solid #43505c;background:#eee}.network .faculty-photo span{font-size:.72rem;color:var(--muted);text-align:center}.network .faculty-photo:hover span{color:var(--accent)}@media(max-width:480px){.faculty-photo img{width:70px;height:86px}}
+
+/* Interactive glass publication preview */
+body:has(#paper-dialog[open])>.header,body:has(#paper-dialog[open])>.layout,body:has(#paper-dialog[open])>.credits,body:has(#paper-dialog[open])>.skip{visibility:hidden}
+#paper-dialog{background:rgba(6,9,13,.24);color:#f2f4f8;color-scheme:dark;border:1px solid rgba(152,187,216,.37);box-shadow:0 18px 100px rgba(0,0,0,.55);backdrop-filter:none}
+#paper-dialog::backdrop{background:rgba(0,0,0,.035);backdrop-filter:none}
+.detail-toolbar{background:rgba(8,12,18,.77);border-bottom:1px solid #35424e}
+.paper-sheet{background:transparent;text-shadow:0 1px 5px #000,0 0 10px #000}
+.paper-masthead{border-color:#8dbbd8;color:#b4e3ff}
+#detail-citation{color:#c0c8d2}#detail-type{color:#f0b78f}#paper-dialog h2{color:#f7f9fc}#detail-authors{color:#b9deef}#detail-date{color:#bdc6cc}.paper-rule{border-color:#4c5661}.paper-sheet h3{color:#d2eaff}.paper-sheet a{color:#a5deff}.paper-actions a,.paper-actions button{background:#142b3c;border-color:#557994;color:#e9f7ff}.paper-actions button{background:#111a22;color:#d2eaff}.paper-note{color:#b8c0c9;border-color:#52616c}.paper-sheet #detail-status{color:#a5deff}
+
+
+/* Still photograph with a localized, cursor-controlled head animation. */
+.profile-portrait{position:relative;overflow:hidden;width:144px;height:144px;display:block;border:1px solid #7297b2;box-shadow:0 0 26px #a5deff23;background:#10151a;isolation:isolate;cursor:crosshair}
+.profile-portrait img{position:absolute;width:322%;height:322%;max-width:none;left:-83.3%;top:-40.3%;object-fit:cover;pointer-events:none;transform:none}
+.profile-portrait .portrait-motion{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.profile-portrait .portrait-motion[hidden]{display:none}
+@media(max-width:850px){.profile-portrait{width:70px;height:70px}}
+@media print{.profile-portrait{display:none}}
+
+/* Small illustrated thought bubble, outside the clipped portrait. */
+.portrait-wrap{position:relative;width:144px;height:144px;margin-bottom:20px;isolation:isolate}
+.portrait-wrap .profile-portrait{margin:0}.profile-portrait:focus-visible{outline:2px solid var(--accent);outline-offset:4px}
+.profile:has(.thought-bubble:not([hidden])){z-index:9}
+.thought-bubble{position:absolute;z-index:3;bottom:65%;left:79%;width:210px;max-width:calc(100vw - 135px);padding:13px 15px;background:#eff8ff;color:#162435;border:1px solid #b9d6e9;border-radius:28px 28px 25px 19px;box-shadow:0 7px 25px #0009,0 0 22px #a5deff26;font-size:.86rem;font-weight:600;line-height:1.4;text-align:center;pointer-events:none;transform-origin:12% 95%;animation:thought-pop .28s ease-out both}
+.thought-bubble[hidden]{display:none}
+.thought-bubble:after,.thought-bubble:before{content:"";position:absolute;background:#eff8ff;border:1px solid #b9d6e9;border-radius:50%}
+.thought-bubble:before{height:12px;width:12px;bottom:-11px;left:9px}
+.thought-bubble:after{height:6px;width:6px;bottom:-20px;left:0}
+@keyframes thought-pop{from{opacity:0;transform:translate(-5px,5px) scale(.92)}to{opacity:1;transform:none}}
+@media(prefers-reduced-motion:reduce){.thought-bubble{animation:none}}
+@media(max-width:850px){.portrait-wrap{width:70px;height:70px;grid-row:span 2;margin:0}.thought-bubble{left:calc(100% + 9px);bottom:40%;width:210px;max-width:calc(100vw - 130px);font-size:.82rem}}
+@media print{.portrait-wrap{display:none}}
+
+/* Compact thought stays above the image: no obstruction of face or adjacent text. */
+.thought-bubble{bottom:calc(100% + 6px);left:50%;translate:-50% 0;width:181px;max-width:calc(100vw - 70px);padding:7px 9px;font-size:.69rem;line-height:1.28;font-weight:650;border-radius:15px;text-wrap:pretty;transform-origin:50% 100%;box-shadow:0 4px 14px #0006}
+.thought-bubble:before{height:7px;width:7px;left:calc(50% - 3px);bottom:-9px}
+.thought-bubble:after{height:3px;width:3px;left:calc(50% + 1px);bottom:-14px}
+@media(min-width:851px){.profile{top:118px}.profile:has(.thought-bubble:not([hidden])){z-index:9}}
+@media(max-width:850px){.thought-bubble{left:0;translate:0 0;width:163px;bottom:calc(100% + 7px);font-size:.68rem}.thought-bubble:before{left:32px}.thought-bubble:after{left:35px}}
+.header-controls{display:flex;align-items:center;gap:8px;flex-shrink:0}
+.theme-toggle{display:inline-flex;align-items:center;gap:6px;padding:5px 7px;border:1px solid var(--line);border-radius:5px;background:transparent;color:var(--muted);font-size:.78rem;white-space:nowrap}
+.theme-track{position:relative;display:block;width:30px;height:17px;border-radius:99px;background:#26313b;border:1px solid #536270}
+.theme-knob{position:absolute;left:2px;top:2px;width:11px;height:11px;border-radius:50%;background:#b3dfff;transition:transform .2s}
+.theme-toggle[aria-pressed=true] .theme-track{background:#d8e9f4;border-color:#8baac0}.theme-toggle[aria-pressed=true] .theme-knob{transform:translateX(13px);background:#235e85}
+@media(max-width:850px){.header-controls{margin-left:auto;gap:6px}.header-controls .motion{margin-left:0}.bar{gap:8px}}
+@media(max-width:410px){.header-controls{gap:3px}.theme-toggle{padding:4px}.header-controls .motion{padding:5px 6px}.brand{font-size:.83rem}.brand span{margin-right:4px}}
+/* Light atlas theme, with readable dark blue accents and live atoms. */
+:root[data-theme=light]{color-scheme:light;--bg:#f5f8fb;--panel:#fff;--text:#172737;--muted:#475b6b;--accent:#145c89;--copper:#975025;--line:#c5d4df}
+[data-theme=light] body:before{background:radial-gradient(ellipse at 78% 10%,#e3eef7,transparent 67%)}
+[data-theme=light] .header{background:#f8fbfdec}
+[data-theme=light] .profile,[data-theme=light] .card{background:#fffffff0;border-color:#c5d4df;box-shadow:0 7px 24px #4369870b}
+[data-theme=light] .hero p,[data-theme=light] .bodycopy{color:#334b5e}
+[data-theme=light] .hero .field-hint{color:#536c7e}
+[data-theme=light] a:hover{color:#0a3d60}
+[data-theme=light] .tag,[data-theme=light] .symbol,[data-theme=light] .country,[data-theme=light] .skills span{background:#e9f2f8;color:#245a7a;border-color:#bdd0df}
+[data-theme=light] .btn,[data-theme=light] .filter,[data-theme=light] .paper-view,[data-theme=light] .copy{background:#fff;color:#244c65;border-color:#b9ccd9}
+[data-theme=light] .btn:hover,[data-theme=light] .paper-view:hover{background:#e0edf6}
+[data-theme=light] .btn.primary,[data-theme=light] .filter[aria-pressed=true]{background:#195f89;color:#fff;border-color:#195f89}
+[data-theme=light] .btn.primary:hover{background:#0d496d}
+[data-theme=light] .entry:before{background:#d5e9f6;border-color:#246b94}
+[data-theme=light] .contact{background:linear-gradient(120deg,#fffffff2,#e6f0f6ed);border-color:#c0d5e2}
+[data-theme=light] .contact p{color:#334d5d}
+[data-theme=light] .profile-portrait{border-color:#6b9ab8;box-shadow:0 0 20px #326e9825}
+[data-theme=light] .thought-bubble{background:#fff;color:#24435a;border-color:#a8c1d4;box-shadow:0 3px 14px #274a6e26}
+[data-theme=light] .thought-bubble:before,[data-theme=light] .thought-bubble:after{background:#fff;border-color:#a8c1d4}
+[data-theme=light] #paper-dialog{background:#ffffff99;color:#172737;border-color:#7da5bf;box-shadow:0 18px 70px #23455b30;color-scheme:light}
+[data-theme=light] #paper-dialog::backdrop{background:#f4f9fc15}
+[data-theme=light] .detail-toolbar{background:#eaf2f8dc;color:#19435f;border-color:#b1c7d6}
+[data-theme=light] .detail-toolbar button{background:#fff;color:#1b4d6e;border-color:#9ab8cc}
+[data-theme=light] .paper-sheet{text-shadow:0 1px 5px #fff,0 0 10px #fff}
+[data-theme=light] .paper-masthead,[data-theme=light] .paper-sheet h3,[data-theme=light] #detail-authors{color:#194b6d}
+[data-theme=light] #detail-citation,[data-theme=light] #detail-date,[data-theme=light] .paper-note{color:#42566b}
+[data-theme=light] #detail-type{color:#975025}
+[data-theme=light] #paper-dialog h2{color:#142d43}
+[data-theme=light] .paper-rule,[data-theme=light] .paper-note{border-color:#b5c7d5}
+[data-theme=light] .paper-sheet a,[data-theme=light] .paper-sheet #detail-status{color:#145c89}
+[data-theme=light] .paper-actions a,[data-theme=light] .paper-actions button{background:#ecf5fb;color:#234f6c;border-color:#9ab9ce}
+@media print{[data-theme=light] .profile,[data-theme=light] .card,[data-theme=light] .contact{background:white;box-shadow:none}}
+</style>
+</head>
+<body><canvas id="lattice" aria-hidden="true"></canvas><a class="skip" href="#content">Skip to content</a>
+<header class="header"><div class="bar"><a class="brand" href="#home"><span>ASR</span> Abhay Singh Rana</a><nav aria-label="Primary"><a href="#about">About</a><a href="#research">Research</a><a href="#skills">Skills</a><a href="#publications">Publications</a><a href="#collaboration">Collaborations</a><a href="#cv">CV</a><a href="#contact">Contact</a></nav><div class="header-controls"><button class="theme-toggle" id="theme-toggle" type="button" aria-label="Light mode" aria-pressed="false"><span class="theme-track" aria-hidden="true"><span class="theme-knob"></span></span><span id="theme-label">Light</span></button><button class="motion" id="motion" aria-pressed="false">Pause atoms</button></div></div></header>
+<div class="layout" id="home">
+<aside class="profile"><div class="portrait-wrap"><div class="portrait profile-portrait" tabindex="0" aria-label="Interactive portrait. Hover to reveal a research thought."><img src="portraits/abhay-profile.png" alt="Abhay Singh Rana wearing a white lab coat" width="1254" height="1254" decoding="async"><canvas class="portrait-motion" aria-hidden="true" hidden></canvas></div><div class="thought-bubble" id="portrait-thought" role="tooltip" hidden></div></div><h2>Abhay Singh Rana</h2><p class="role">Materials &amp; device researcher<br>M.Sc. Physics · Electronics</p><div class="location">Biomaterials and Sensor Laboratory<br>Department of Physics, CCS University<br>Meerut, India</div><span class="tag">Research · Materials science</span><div class="profile-links"><a href="https://orcid.org/0009-0008-0843-0431" target="_blank" rel="noopener">ORCID</a><a href="https://scholar.google.com/citations?user=up6uOgcAAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar</a><a href="https://www.linkedin.com/in/abhay-singh-rana-65433a184/" target="_blank" rel="noopener">LinkedIn</a><a href="#contact">Email me</a></div></aside>
+<main id="content"><div class="hero"><div class="kicker">Hello, curious minds.</div><h1>Engineering materials for <span>intelligent sensing.</span></h1><p>I'm Abhay, a physics researcher exploring the connection between functional nanomaterials, energy harvesting, self-powered sensors and brain-inspired devices.</p><div class="actions"><a class="btn primary" href="#publications">Explore publications</a><a class="btn" href="#cv">Academic CV</a><a class="btn" href="#contact">Get in touch</a></div><p class="field-hint">Move your cursor through the atomic field to break bonds; they re-form when you move away.</p></div>
+<div class="metrics"><div class="metric"><b>4</b><span>Published journal articles</span></div><div class="metric"><b>2</b><span>First-author reviews</span></div><div class="metric"><b>1</b><span>Published book chapter</span></div></div>
+<section id="about"><h2>About me</h2><p class="bodycopy">My research brings materials physics and device engineering together. I am especially interested in how interfaces, strain, defects and polarization influence charge transport in semiconductors. My background includes piezoelectric energy harvesting and ratio-controlled metal oxide heterostructures, with a growing focus on low-power, self-powered neuromorphic technologies. I aim to combine synthesis, device fabrication and theoretical modelling to bridge material properties and useful sensing functions.</p></section>
+<section id="research"><div class="section-head"><div><h2>Research interests</h2><p>From atom-scale structure to device-scale function.</p></div></div><div class="grid">
+<article class="card"><span class="symbol">P</span><h3>Piezoelectric nanogenerators</h3><p>2D materials, hybrid MXene/TMD architectures and flexible energy harvesting for autonomous, wearable sensing.</p></article>
+<article class="card"><span class="symbol">2D</span><h3>Mechano-neuromorphic materials</h3><p>Strain and defect engineering, polarization-driven charge transport and artificial synaptic devices.</p></article>
+<article class="card"><span class="symbol">Zn</span><h3>Oxide heterostructures</h3><p>Composition-dependent optical response, bandgap and electronic structure in ZnO-based semiconductor interfaces.</p></article>
+<article class="card"><span class="symbol">DFT</span><h3>Computational materials science</h3><p>Atomistic modelling and electronic structure calculations to connect materials design with device hypotheses.</p></article></div></section>
+<section id="skills"><div class="section-head"><div><h2>Skills &amp; methods</h2><p>How I use computational, fabrication and scientific communication methods to investigate materials and devices.</p></div></div>
+<div class="skills-group"><h3 class="group-title">Computational materials science</h3><div class="grid skill-grid">
+<article class="card skill-card"><div class="skill-top"><span class="symbol">QE</span><span class="skill-note">Developing expertise</span></div><h3>Quantum ESPRESSO</h3><p>Run spin-polarized DFT calculations, relax heterostructures and investigate electronic bands and orbital-resolved density of states.</p></article>
+<article class="card skill-card"><div class="skill-top"><span class="symbol">3D</span></div><h3>Atomistic structure modelling</h3><p>Construct crystal slabs and interfaces, evaluate lattice matching, and prepare structures for first-principles calculations.</p></article>
+<article class="card skill-card"><div class="skill-top"><span class="symbol">QC</span></div><h3>ORCA</h3><p>Explore molecular electronic properties and energetics through quantum chemistry calculations.</p></article>
+<article class="card skill-card"><div class="skill-top"><span class="symbol">ND</span></div><h3>NanoDCAL</h3><p>Explore atomistic electronic-structure and charge-transport modelling in nanoscale materials and devices.</p></article></div></div>
+<div class="skills-group"><h3 class="group-title">Thin-film &amp; device fabrication</h3><div class="grid skill-grid">
+<article class="card skill-card"><div class="skill-top"><span class="symbol">CVD</span></div><h3>Chemical vapor deposition</h3><p>Plan thin-film growth by connecting precursor chemistry, process temperature and film uniformity to the requirements of active device layers.</p></article>
+<article class="card skill-card"><div class="skill-top"><span class="symbol">PVD</span></div><h3>DC &amp; RF sputtering</h3><p>Design deposition routes for conducting electrodes and oxide or dielectric films, with a focus on neuromorphic memory and piezoelectric device stacks.</p></article>
+</div></div>
+<div class="skills-group"><h3 class="group-title">Data &amp; scientific communication</h3><div class="grid skill-grid">
+<article class="card skill-card"><div class="skill-top"><span class="symbol">f(x)</span></div><h3>Origin / data analysis</h3><p>Fit experimental data, extract material parameters and produce clear, publication-quality scientific plots.</p></article>
+<article class="card skill-card"><div class="skill-top"><span class="symbol">Ai</span></div><h3>Adobe Illustrator</h3><p>Create vector-based device illustrations, graphical abstracts and clear scientific schematics.</p></article>
+<article class="card skill-card"><div class="skill-top"><span class="symbol">TeX</span></div><h3>LaTeX</h3><p>Prepare research manuscripts with consistent equations, references, tables and technical figures.</p></article>
+<article class="card skill-card"><div class="skill-top"><span class="symbol">R&amp;D</span></div><h3>Research literature synthesis</h3><p>Compare reported materials and device architectures, identify research gaps and communicate evidence through structured reviews.</p></article>
+</div></div></section>
+
+<section id="publications"><div class="section-head"><div><h2>Publications</h2><p>Select a title to read the paper overview, authors, abstract summary and publisher details.</p></div></div><div class="filters" role="group" aria-label="Filter publications"><button class="filter" data-filter="all" aria-pressed="true">All (5)</button><button class="filter" data-filter="first" aria-pressed="false">First author (2)</button><button class="filter" data-filter="journal" aria-pressed="false">Journal articles (4)</button><button class="filter" data-filter="book" aria-pressed="false">Book chapters (1)</button></div>
+<article class="pub" data-type="first journal"><div class="year">2026</div><div><h3><button class="paper-title" data-paper="0" aria-haspopup="dialog">MXene–Transition Metal Dichalcogenide Hybrid Flexible Piezoelectric Nanogenerators for Self-Powered Systems: From Materials Engineering to Device Architectures</button></h3><p><strong>Abhay Singh Rana</strong>, Manisha Sharma, Deepak Kumar, Omkar Pawar, Binay Kumar, Sooman Lim, Sanjeev Kumar Sharma</p><p class="journal">ACS Applied Electronic Materials · 8 (21), 9200–9241 <span class="tag">First author</span></p><p>Published 27 October 2026.</p><a href="https://doi.org/10.1021/acsaelm.6c01064" target="_blank" rel="noopener">DOI: 10.1021/acsaelm.6c01064</a> <button class="paper-view" data-paper="0" aria-haspopup="dialog">View paper overview</button></div></article>
+<article class="pub" data-type="first journal"><div class="year">2026</div><div><h3><button class="paper-title" data-paper="1" aria-haspopup="dialog">Advanced piezoelectric nanogenerators for next-generation self-powered nano-bio sensors</button></h3><p><strong>Abhay Singh Rana</strong>, Manisha Sharma (equal first authors), Rajesh K. Gangwar, Ajeet Kaushik, Sanjeev Kumar Sharma</p><p class="journal">Materials Research Express · 13, 202001 <span class="tag">Co-first author</span></p><p>Published 22 October 2026 · Open access.</p><a href="https://doi.org/10.1088/2053-1591/aead56" target="_blank" rel="noopener">DOI: 10.1088/2053-1591/aead56</a> <button class="paper-view" data-paper="1" aria-haspopup="dialog">View paper overview</button></div></article>
+<article class="pub" data-type="journal"><div class="year">2026</div><div><h3><button class="paper-title" data-paper="2" aria-haspopup="dialog">MXene@IDE-Assisted Sensors to Manage Cardiac Abnormalities Induced by Heavy Metal Exposure: Toward Diagnostic and Therapeutic Strategies</button></h3><p>Km. Preeti, Manisha Sharma, <strong>Abhay Singh Rana</strong>, Dinesh Kumar Saini, Sunil Luhar, Alok Chandra Bharti, Ajeet Kaushik, Sanjeev Kumar Sharma</p><p class="journal">ACS Applied Nano Materials · 9 (28), 13195–13236</p><a href="https://doi.org/10.1021/acsanm.6c00397" target="_blank" rel="noopener">DOI: 10.1021/acsanm.6c00397</a> <button class="paper-view" data-paper="2" aria-haspopup="dialog">View paper overview</button></div></article>
+<article class="pub" data-type="journal"><div class="year">2025</div><div><h3><button class="paper-title" data-paper="3" aria-haspopup="dialog">Nanosponges for Chemosensors and Biosensors: Next Generation Functional Materials</button></h3><p>Simran Verma, Km. Preeti, <strong>Abhay Singh Rana</strong>, Sanjeev Kumar Sharma</p><p class="journal">Chemistry – An Asian Journal · 20 (24), e00876</p><a href="https://doi.org/10.1002/asia.202500876" target="_blank" rel="noopener">DOI: 10.1002/asia.202500876</a> <button class="paper-view" data-paper="3" aria-haspopup="dialog">View paper overview</button></div></article>
+<article class="pub" data-type="book"><div class="year">2025</div><div><h3><button class="paper-title" data-paper="4" aria-haspopup="dialog">Assessing the Business Potential of Nanotechnology</button></h3><p>Ravi Kumar, Pashupati Pratap Neelratan, <strong>Abhay Singh Rana</strong>, Shivom, Mahender Pal, Sanjeev Kumar Sharma</p><p>Book chapter · Exploring Nanotechnology for a Sustainable Economy, pp. 1–38</p><p class="journal">CRC Press / Taylor &amp; Francis</p><a href="https://doi.org/10.1201/9781003632498-1" target="_blank" rel="noopener">DOI: 10.1201/9781003632498-1</a> <button class="paper-view" data-paper="4" aria-haspopup="dialog">View paper overview</button></div></article>
+</section>
+<section id="collaboration"><div class="section-head"><div><h2>Research collaborations</h2><p>Academic mentor and selected verified faculty and research co-authors, grouped by their institutional locations.</p></div></div>
+<div class="network-intro"><span class="country">India</span><span class="country">United States</span><span class="country">South Korea</span><span class="country">Australia</span></div><div class="grid network">
+<article class="card"><span class="country-label">India · Mentor</span><a class="faculty-photo" href="https://vidwan.inflibnet.ac.in/profile/644656" target="_blank" rel="noopener" aria-label="Photo source for Prof. Sanjeev Kumar Sharma"><img src="portraits/sharma.jpg" alt="Portrait of Prof. Sanjeev Kumar Sharma" width="88" height="102" loading="lazy"><span>Photo source</span></a><h3 class="person">Prof. Sanjeev Kumar Sharma</h3><div class="institution">Chaudhary Charan Singh University · Meerut</div><p>M.Sc. research supervisor and publication co-author.</p><a href="https://www.ccsuniversity.ac.in/faculty/Science/department/Physics" target="_blank" rel="noopener">Institution</a> · <a href="https://doi.org/10.1088/2053-1591/aead56" target="_blank" rel="noopener">Joint paper</a></article>
+<article class="card"><span class="country-label">United States · Faculty co-author</span><a class="faculty-photo" href="https://www.wgcu.org/show/gulf-coast-life/2021-01-25/florida-polytechnic-university-professors-research-included-in-who-covid-19-database" target="_blank" rel="noopener" aria-label="Photo source for Prof. Ajeet Kaushik"><img src="portraits/kaushik.jpg" alt="Portrait of Prof. Ajeet Kaushik" width="88" height="102" loading="lazy"><span>Photo source</span></a><h3 class="person">Prof. Ajeet Kaushik</h3><div class="institution">Florida Polytechnic University · Lakeland</div><p>Nano-enabled sensing and self-powered biosensing research.</p><a href="https://floridapoly.edu/faculty/bios/ajeet-kaushik/" target="_blank" rel="noopener">Faculty profile</a> · <a href="https://doi.org/10.1088/2053-1591/aead56" target="_blank" rel="noopener">Joint paper</a></article>
+<article class="card"><span class="country-label">India · Faculty co-author</span><a class="faculty-photo" href="https://physics.du.ac.in/condensed-matter-physics.php" target="_blank" rel="noopener" aria-label="Photo source for Prof. Binay Kumar"><img src="portraits/binay.jpg" alt="Portrait of Prof. Binay Kumar" width="88" height="102" loading="lazy"><span>Photo source</span></a><h3 class="person">Prof. Binay Kumar</h3><div class="institution">University of Delhi · Physics &amp; Astrophysics</div><p>Flexible piezoelectric nanogenerators and device architectures.</p><a href="https://physics.du.ac.in/condensed-matter-physics.php" target="_blank" rel="noopener">Faculty directory</a> · <a href="https://doi.org/10.1021/acsaelm.6c01064" target="_blank" rel="noopener">Joint paper</a></article>
+<article class="card"><span class="country-label">South Korea · Faculty co-author</span><a class="faculty-photo" href="https://isac8058.github.io/ppel-lab/" target="_blank" rel="noopener" aria-label="Photo source for Prof. Sooman Lim"><img src="portraits/lim.jpg" alt="Portrait of Prof. Sooman Lim" width="88" height="102" loading="lazy"><span>Photo source</span></a><h3 class="person">Prof. Sooman Lim</h3><div class="institution">Jeonbuk National University · Flexible and Printable Electronics</div><p>MXene–TMD hybrid flexible nanogenerator research.</p><a href="https://pure.jbnu.ac.kr/en/persons/sooman-lim/" target="_blank" rel="noopener">Faculty profile</a> · <a href="https://doi.org/10.1021/acsaelm.6c01064" target="_blank" rel="noopener">Joint paper</a></article>
+<article class="card"><span class="country-label">India · Faculty co-author</span><a class="faculty-photo" href="https://beta.du.ac.in/dzoology/" target="_blank" rel="noopener" aria-label="Photo source for Prof. Alok Chandra Bharti"><img src="portraits/bharti.jpg" alt="Portrait of Prof. Alok Chandra Bharti" width="88" height="102" loading="lazy"><span>Photo source</span></a><h3 class="person">Prof. Alok Chandra Bharti</h3><div class="institution">University of Delhi · Department of Zoology</div><p>MXene-assisted sensing for cardiac health applications.</p><a href="https://www.du.ac.in/index.php?page=department-of-zoology" target="_blank" rel="noopener">Faculty directory</a> · <a href="https://doi.org/10.1021/acsanm.6c00397" target="_blank" rel="noopener">Joint paper</a></article>
+<article class="card"><span class="country-label">Australia · Research co-author</span><h3 class="person">Sunil Luhar</h3><div class="institution">RMIT University · Victoria (paper affiliation)</div><p>MXene-assisted interdigitated-electrode sensing review.</p><a href="https://doi.org/10.1021/acsanm.6c00397" target="_blank" rel="noopener">Joint paper</a></article>
+<article class="card"><span class="country-label">India · Research co-author</span><h3 class="person">Rajesh K. Gangwar</h3><div class="institution">Council of Science &amp; Technology, Uttar Pradesh · Lucknow (paper affiliation)</div><p>Self-powered nano-bio sensors and piezoelectric energy harvesting review.</p><a href="https://doi.org/10.1088/2053-1591/aead56" target="_blank" rel="noopener">Joint paper</a></article></div>
+<p class="small">Collaborations refer to documented co-authorship or supervision; they do not imply appointments at partner institutions. Countries refer to institutions, not nationality. Faculty portraits link to their public photo sources.</p></section>
+<section id="cv"><div class="section-head"><div><h2>Academic journey</h2><p>Education and research experience.</p></div><button class="btn" id="printcv">Print / save CV</button></div><div class="timeline">
+<article class="entry"><small>2025–2026 · M.Sc. thesis</small><h3>Modulating the Optical Properties and Bandgap of ZnO/g-C₃N₄ Heterostructures via Ratio Optimization for Sensor Applications</h3><p>Studied the effect of composition on optical absorption, Tauc bandgap, Urbach energy, and optical constants using UV–visible spectroscopy. Supervisor: Prof. Sanjeev Kumar Sharma.</p></article>
+<article class="entry"><small>2024–2025 · M.Sc. thesis</small><h3>Advanced 2D Materials for Piezoelectric Nanogenerators: Towards Self-Powered Systems for Environmental Sustainability</h3><p>Investigated energy harvesting using 2D materials, thin films and composites, including MoS₂ and WS₂, with wearable and autonomous sensing applications. Supervisor: Prof. Sanjeev Kumar Sharma.</p></article>
+<article class="entry"><small>2026</small><h3>Master of Science · Physics (Electronics)</h3><p>Chaudhary Charan Singh University, Meerut, India</p></article>
+<article class="entry"><small>2024</small><h3>Bachelor of Science · Physics, Mathematics &amp; Chemistry</h3><p>Chaudhary Charan Singh University, India</p></article></div>
+</section>
+<section id="contact" class="contact"><h2>Let's connect.</h2><p>I welcome conversations about functional materials, energy harvesting, sensing, and neuromorphic devices, as well as interdisciplinary research collaborations.</p><div class="contact-list"><div class="contact-row"><a href="mailto:abhayrana.phy@ccsuniversity.ac.in">abhayrana.phy@ccsuniversity.ac.in</a><button class="copy" data-email="abhayrana.phy@ccsuniversity.ac.in">Copy</button></div><div class="contact-row"><a href="mailto:abhaysingh3483@gmail.com">abhaysingh3483@gmail.com</a><button class="copy" data-email="abhaysingh3483@gmail.com">Copy</button></div><div class="contact-row"><a href="https://www.linkedin.com/in/abhay-singh-rana-65433a184/" target="_blank" rel="noopener">LinkedIn profile</a><a href="https://orcid.org/0009-0008-0843-0431" target="_blank" rel="noopener">ORCID profile</a><a href="https://scholar.google.com/citations?user=up6uOgcAAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar profile</a></div></div><div id="toast" role="status" aria-live="polite"></div></section>
+</main></div><footer class="credits"><p>© 2026 Abhay Singh Rana · Meerut, India · Illustrative atomic field with interactive bonds (not a physical simulation).</p></footer>
+<dialog id="paper-dialog" aria-labelledby="detail-title"><div class="detail-toolbar"><span>PUBLICATION PREVIEW</span><button id="paper-close" autofocus aria-label="Close paper overview">Close ×</button></div><article class="paper-sheet"><header class="paper-masthead"><div id="detail-journal"></div><div id="detail-citation"></div></header><div id="detail-type"></div><h2 id="detail-title"></h2><p id="detail-authors"></p><p id="detail-date"></p><div class="paper-rule"></div><h3 id="detail-abstract-label">Abstract summary</h3><p id="detail-abstract"></p><h3>Research topics</h3><p id="detail-topics"></p><div class="paper-doi"><strong>DOI:</strong> <a id="detail-doi" target="_blank" rel="noopener"></a></div><div class="paper-actions"><a id="detail-publisher" target="_blank" rel="noopener">Read original publication</a><a id="detail-pdf" target="_blank" rel="noopener" hidden>Official open-access PDF</a><button id="detail-copy">Copy DOI</button></div><p id="detail-status" role="status"></p><p class="paper-note">Bibliographic information and a concise, original summary of the publisher's abstract or chapter. This is a portfolio preview, not the official typeset first page; follow the DOI for the original text.</p></article></dialog>
+<script>
+const canvas=document.getElementById('lattice'), ctx=canvas.getContext('2d'), motion=document.getElementById('motion'), media=matchMedia('(prefers-reduced-motion: reduce)');
+let w=0,h=0,ratio=1,mouse={x:0,y:0,active:false},paused=media.matches,frame=0,lastT=performance.now(),time=0,nodes=[],bonds=[],sparks=[];
+const clamp=(v,a,b)=>Math.max(a,Math.min(b,v)),hypot=Math.hypot;
+let lightTheme=false;const palette=['#74e1ff','#9ac1ff','#f3b7a2'];const dayPalette=['#2876ae','#486fa5','#c46c43'];
+function makeField(){
+  const spacing=w<650?136:190, cols=Math.ceil(w/spacing)+2,rows=Math.ceil(h/(spacing*.82))+2;
+  nodes=[]; bonds=[];sparks=[];
+  for(let row=-1;row<rows-1;row++)for(let col=-1;col<cols-1;col++){
+    let id=nodes.length,phase=id*2.399963, bx=col*spacing+(row%2?spacing/2:0)+Math.sin(phase)*23,by=row*spacing*.82+Math.cos(phase)*19;
+    if(bx<-80||bx>w+80||by<-80||by>h+80)continue;
+    nodes.push({bx,by,x:bx,y:by,r:18+((id*7)%15),phase,color:(lightTheme?dayPalette:palette)[id%palette.length],shiftX:0,shiftY:0});
+  }
+  for(let i=0;i<nodes.length;i++)for(let j=i+1;j<nodes.length;j++){let a=nodes[i],b=nodes[j],d=hypot(a.bx-b.bx,a.by-b.by);if(d<spacing*1.28&&d>50)bonds.push({i,j,damage:0,shock:0,wasBroken:false,phase:i*.43+j*.77});}
+}
+function resize(){w=innerWidth;h=innerHeight;ratio=Math.min(devicePixelRatio||1,2);canvas.width=Math.floor(w*ratio);canvas.height=Math.floor(h*ratio);ctx.setTransform(ratio,0,0,ratio,0,0);makeField();draw(performance.now(),true);}
+function nearestPoint(a,b,x,y){let dx=b.x-a.x,dy=b.y-a.y,t=clamp(((x-a.x)*dx+(y-a.y)*dy)/(dx*dx+dy*dy||1),0,1);return{x:a.x+dx*t,y:a.y+dy*t,t};}
+function burst(x,y){if(paused||sparks.length>100)return;for(let k=0;k<7;k++){let angle=k*Math.PI*2/7+Math.random()*.5,speed=9+Math.random()*18;sparks.push({x,y,vx:Math.cos(angle)*speed,vy:Math.sin(angle)*speed,life:1});}}
+function point(x,y,r,style){ctx.fillStyle=style;ctx.beginPath();ctx.arc(x,y,r,0,Math.PI*2);ctx.fill();}
+function atom(n){ctx.save();ctx.translate(n.x,n.y);
+  const glow=ctx.createRadialGradient(0,0,0,0,0,n.r*1.15);glow.addColorStop(0,'rgba(110,190,255,.12)');glow.addColorStop(1,'rgba(0,0,0,0)');point(0,0,n.r*1.15,glow);
+  for(let k=0;k<3;k++){const angle=n.phase*.13+k*Math.PI/3;ctx.save();ctx.rotate(angle);ctx.strokeStyle=lightTheme?'rgba(48,96,138,.34)':'rgba(154,200,228,.28)';ctx.lineWidth=.75;ctx.beginPath();ctx.ellipse(0,0,n.r,n.r*.42,0,0,Math.PI*2);ctx.stroke();let a=time*(1+k*.19)+n.phase+k*2.1,ex=Math.cos(a)*n.r,ey=Math.sin(a)*n.r*.42;ctx.shadowBlur=8;ctx.shadowColor=n.color;point(ex,ey,2.1,n.color);ctx.shadowBlur=0;ctx.restore();}
+  const nuc=n.r*.24;ctx.shadowBlur=7;ctx.shadowColor='#ee9067';point(0,0,nuc,'rgba(255,204,174,.45)');ctx.shadowBlur=0;
+  for(let k=0;k<6;k++){let a=k*Math.PI/3+n.phase*.21,rr=nuc*.58;point(Math.cos(a)*rr,Math.sin(a)*rr,nuc*.44,k%2?'#d9e5f0':'#e88e77');}point(0,0,nuc*.30,lightTheme?'#9d512d':'#f9d5ad');ctx.restore();}
+function draw(now,staticOnly=false){const dt=staticOnly||paused?0:clamp((now-lastT)/1000,0,.035);lastT=now;time+=dt;ctx.clearRect(0,0,w,h);
+  for(const n of nodes){let x=n.bx+Math.sin(time*.35+n.phase)*15,y=n.by+Math.cos(time*.31+n.phase)*11;let dx=x-mouse.x,dy=y-mouse.y,dist=hypot(dx,dy),force=mouse.active&&!paused?Math.max(0,1-dist/155)*47:0;let tx=dist?dx/dist*force:0,ty=dist?dy/dist*force:0;n.shiftX+=(tx-n.shiftX)*Math.min(1,dt*3.4);n.shiftY+=(ty-n.shiftY)*Math.min(1,dt*3.4);n.x=x+n.shiftX;n.y=y+n.shiftY;}
+  for(const b of bonds){let a=nodes[b.i],n=nodes[b.j],p=nearestPoint(a,n,mouse.x,mouse.y),d=hypot(p.x-mouse.x,p.y-mouse.y),target=mouse.active&&!paused?clamp((122-d)/67,0,1):0;b.shock=Math.max(target,b.shock*Math.exp(-dt*1.45));b.damage+=(b.shock-b.damage)*Math.min(1,dt*(b.shock>b.damage?3.5:1.5));if(b.damage>.52&&!b.wasBroken){burst(p.x,p.y);b.wasBroken=true;}if(b.damage<.16)b.wasBroken=false;
+    let dx=n.x-a.x,dy=n.y-a.y,len=hypot(dx,dy)||1,ux=dx/len,uy=dy/len,ax=a.x+ux*a.r*.45,ay=a.y+uy*a.r*.45,bx=n.x-ux*n.r*.45,by=n.y-uy*n.r*.45;
+    let mid=clamp(mouse.active?p.t:.5,.18,.82),gap=b.damage*.38;
+    ctx.lineWidth=1;ctx.strokeStyle=(lightTheme?'rgba(68,105,135,':'rgba(123,164,188,')+(0.25-b.damage*.08)+')';ctx.beginPath();ctx.moveTo(ax,ay);ctx.lineTo(ax+(bx-ax)*Math.max(0,mid-gap),ay+(by-ay)*Math.max(0,mid-gap));ctx.moveTo(ax+(bx-ax)*Math.min(1,mid+gap),ay+(by-ay)*Math.min(1,mid+gap));ctx.lineTo(bx,by);ctx.stroke();
+    if(b.damage>.25){ctx.shadowBlur=7;ctx.shadowColor='#faad79';let s=Math.max(0,mid-gap),t=Math.min(1,mid+gap);point(ax+(bx-ax)*s,ay+(by-ay)*s,1.9,'rgba(255,155,101,.9)');point(ax+(bx-ax)*t,ay+(by-ay)*t,1.9,'rgba(255,155,101,.9)');ctx.shadowBlur=0;}
+  }
+  for(const n of nodes)atom(n);
+  for(const s of sparks){s.x+=s.vx*dt;s.y+=s.vy*dt;s.life-=dt*.72;if(s.life>0)point(s.x,s.y,1.6,'rgba(255,173,116,'+s.life+')');}sparks=sparks.filter(s=>s.life>0);
+}
+function loop(t){draw(t);if(!paused)frame=requestAnimationFrame(loop);}
+function setMotion(p){paused=p;motion.textContent=p?'Resume atoms':'Pause atoms';motion.setAttribute('aria-pressed',String(p));cancelAnimationFrame(frame);lastT=performance.now();if(p){mouse.active=false;sparks=[];for(const n of nodes){n.shiftX=n.shiftY=0;}for(const b of bonds){b.damage=0;b.shock=0;};draw(lastT,true);}else frame=requestAnimationFrame(loop);}
+addEventListener('resize',resize,{passive:true});addEventListener('pointermove',e=>{mouse={x:e.clientX,y:e.clientY,active:true}},{passive:true});addEventListener('pointerdown',e=>{mouse={x:e.clientX,y:e.clientY,active:true}},{passive:true});addEventListener('pointerup',e=>{if(e.pointerType!=='mouse')mouse.active=false},{passive:true});document.addEventListener('pointerleave',()=>mouse.active=false);addEventListener('blur',()=>mouse.active=false);motion.addEventListener('click',()=>setMotion(!paused));media.addEventListener('change',e=>setMotion(e.matches));resize();setMotion(paused);
+
+document.querySelectorAll('.filter').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('.filter').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));document.querySelectorAll('.pub').forEach(p=>p.hidden=!(b.dataset.filter==='all'||p.dataset.type.split(' ').includes(b.dataset.filter)));}));
+document.getElementById('printcv').addEventListener('click',()=>print());document.querySelectorAll('.copy').forEach(b=>b.addEventListener('click',async()=>{const output=document.getElementById('toast');try{await navigator.clipboard.writeText(b.dataset.email);output.textContent='Email copied to clipboard.';}catch{output.textContent='Select the email address to copy it.';}}));
+const papers=[{"doi":"10.1021/acsaelm.6c01064","journal":"ACS Applied Electronic Materials","citation":"2026 · Volume 8, Issue 21 · pp. 9200–9241","date":"Published online 27 October 2026","type":"Review article","authors":"Abhay Singh Rana, Manisha Sharma, Deepak Kumar, Omkar Pawar, Binay Kumar, Sooman Lim, Sanjeev Kumar Sharma","summary":"This review examines how flexible piezoelectric energy harvesters can benefit from combining MXenes with transition-metal dichalcogenides. It compares approaches for tuning defects, crystal phases and interfaces to improve the mechanisms that convert mechanical deformation into electrical output. The discussion connects material-level design with wearable devices, sensors and autonomous electronics. It also considers durability, electrical losses and scalability, identifying priorities needed to make hybrid nanogenerators practical.","topics":["MXene–TMD hybrids","Piezoelectric nanogenerators","Interface engineering","Self-powered devices"],"publisher":"https://doi.org/10.1021/acsaelm.6c01064"},{"doi":"10.1088/2053-1591/aead56","journal":"Materials Research Express","citation":"2026 · Volume 13 · Article 202001","date":"Published 22 October 2026","type":"Topical review · Open access","authors":"Abhay Singh Rana, Manisha Sharma (equal first authors), Rajesh K. Gangwar, Ajeet Kaushik, Sanjeev Kumar Sharma","summary":"The article surveys nanoscale layered materials as active components in generators that harvest mechanical energy for biomedical sensing. It compares material selection, fabrication and measurement approaches, developing a framework for understanding why device geometry and electromechanical properties jointly determine performance. It considers ways to improve usable output, long-term signal reliability and integration, alongside the need for reproducible testing of wearable and autonomous sensors.","topics":["Two-dimensional materials","Energy harvesting","Nano-biosensors","Wearable electronics"],"publisher":"https://doi.org/10.1088/2053-1591/aead56","pdf":"https://iopscience.iop.org/article/10.1088/2053-1591/aead56/pdf"},{"doi":"10.1021/acsanm.6c00397","journal":"ACS Applied Nano Materials","citation":"2026 · Volume 9, Issue 28 · pp. 13195–13236","date":"Published 2026","type":"Review article","authors":"Km. Preeti, Manisha Sharma, Abhay Singh Rana, Dinesh Kumar Saini, Sunil Luhar, Alok Chandra Bharti, Ajeet Kaushik, Sanjeev Kumar Sharma","summary":"This review connects heavy-metal exposure and cardiovascular complications with electrochemical sensing platforms. It focuses on MXene-coated interdigitated electrodes, discussing how conducting surfaces and electrode geometry influence chemical detection and sensor performance. Examples from published work illustrate approaches to identifying harmful metal ions and cardiac-related biomarkers. The authors discuss stability constraints and research directions for translating these materials into practical diagnostic and therapeutic-support technologies.","topics":["MXenes","Interdigitated electrodes","Heavy-metal detection","Electrochemical biosensors"],"publisher":"https://doi.org/10.1021/acsanm.6c00397"},{"doi":"10.1002/asia.202500876","journal":"Chemistry – An Asian Journal","citation":"2025 · Volume 20, Issue 24 · Article e00876","date":"First published 26 November 2025","type":"Review article","authors":"Simran Verma, Km. Preeti, Abhay Singh Rana, Sanjeev Kumar Sharma","summary":"The review discusses porous nanosponge materials whose internal architecture and surface chemistry can be tailored to capture target molecules. It compares functionalization, construction and sensing strategies for optical, electrochemical and enzyme-based devices, including environmental contaminants and biological markers. The discussion identifies durability, regeneration and simultaneous detection of multiple targets as continuing challenges for miniaturized sensor platforms.","topics":["Nanosponges","Chemical sensing","Biosensors","Porous functional materials"],"publisher":"https://doi.org/10.1002/asia.202500876"},{"doi":"10.1201/9781003632498-1","journal":"Exploring Nanotechnology for a Sustainable Economy","citation":"CRC Press · Chapter 1 · pp. 1–38","date":"Published November 2025 (book chapter)","type":"Book chapter","authors":"Ravi Kumar, Pashupati Pratap Neelratan, Abhay Singh Rana, Shivom, Mahender Pal, Sanjeev Kumar Sharma","summary":"The chapter explores the commercial prospects of nanotechnology, comparing important material families and applications in energy, health, electronics and sustainability. It discusses how the transition from laboratory discoveries to products depends on manufacturing cost, scale, investment and public confidence. It also considers safety, regulation and ethical implications as part of responsible commercialization.","topics":["Nanomaterials","Commercialization","Sustainability","Regulation and ethics"],"publisher":"https://doi.org/10.1201/9781003632498-1"}]
+;
+const dlg=document.getElementById('paper-dialog');dlg.addEventListener('pointermove',e=>{mouse={x:e.clientX,y:e.clientY,active:true};},{passive:true});let lastPaperButton=null,selectedPaper=null;
+function put(id,val){document.getElementById(id).textContent=val;}
+document.querySelectorAll('[data-paper]').forEach(btn=>btn.addEventListener('click',()=>{const i=Number(btn.dataset.paper),paper=papers[i];if(!paper)return;selectedPaper=paper;lastPaperButton=btn;
+const title=document.querySelector('.paper-title[data-paper="'+i+'"]').textContent;
+put('detail-journal',paper.journal);put('detail-citation',paper.citation);put('detail-type',paper.type);put('detail-title',title);put('detail-authors',paper.authors);put('detail-date',paper.date);put('detail-abstract-label',i===4?'Chapter overview':'Abstract summary');put('detail-abstract',paper.summary);put('detail-topics',paper.topics.join(' · '));put('detail-doi',paper.doi);put('detail-status','');document.getElementById('detail-doi').href=paper.publisher;document.getElementById('detail-publisher').href=paper.publisher;const pdf=document.getElementById('detail-pdf');pdf.hidden=!paper.pdf;if(paper.pdf)pdf.href=paper.pdf;else pdf.removeAttribute('href');dlg.showModal();dlg.scrollTop=0;}));
+document.getElementById('paper-close').addEventListener('click',()=>dlg.close());
+dlg.addEventListener('click',e=>{if(e.target===dlg){const r=dlg.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)dlg.close();}});
+dlg.addEventListener('close',()=>lastPaperButton?.focus());
+document.getElementById('detail-copy').addEventListener('click',async()=>{if(!selectedPaper)return;try{await navigator.clipboard.writeText(selectedPaper.doi);put('detail-status','DOI copied.');}catch{put('detail-status','Select the DOI to copy it.');}});
+
+/* This is a local 2-D deformation of the supplied photo, not a replacement face.
+   The body and outer background retain their original pixels. */
+(() => {
+ const portrait=document.querySelector('.profile-portrait');
+ if(!portrait)return;
+ const img=portrait.querySelector('img'), surface=portrait.querySelector('canvas');
+ const reduced=matchMedia('(prefers-reduced-motion: reduce)'), N=288;
+ const context=surface.getContext('2d',{alpha:false});
+ if(!context)return;
+ surface.width=surface.height=N;
+ let source, output, weights, raf=0, ready=false, active=false;
+ const target={x:0,y:0,p:0,b:0}, pose={x:0,y:0,p:0,b:0};
+ const cap=(n,a,b)=>Math.max(a,Math.min(b,n));
+ const smooth=(a,b,v)=>{const t=cap((v-a)/(b-a),0,1);return t*t*(3-2*t)};
+ const light=()=>document.documentElement.dataset.theme==='light';
+ function sunglasses(){
+   // Original pixel-art vector, inspired by the supplied black checkerboard glasses.
+   // Eye centers in the original crop are near x=.434 and x=.589, y=.354.
+   const x=.345*N,y=.330*N,W=.330*N,H=.094*N,dx=W/30,dy=H/7;
+   context.fillStyle='#080808';
+   context.fillRect(x,y,W,dy*2);
+   for(let row=2;row<7;row++){
+      const inset=Math.min(3,row-1), lens=14-inset*2;
+      context.fillRect(x+inset*dx,y+row*dy,lens*dx,dy);
+      context.fillRect(x+(16+inset)*dx,y+row*dy,lens*dx,dy);
+   }
+   context.fillStyle='#fff';
+   for(const start of [3,19])for(let k=0;k<3;k++){
+      context.fillRect(x+(start+k)*dx,y+(2+k)*dy,dx,dy);
+      if(k<2)context.fillRect(x+(start+k+2)*dx,y+(2+k)*dy,dx,dy);
+   }
+ }
+ function neutral(){if(!source)return;context.putImageData(source,0,0);surface.hidden=!light();}
+ const prepare=()=>{
+   if(!img.naturalWidth)return;
+   const side=img.naturalWidth/3.22;
+   context.drawImage(img,side*.833,side*.403,side,side,0,0,N,N);
+   if(light())sunglasses();
+   source=context.getImageData(0,0,N,N);
+   output=context.createImageData(N,N);
+   weights=new Float32Array(N*N);
+   for(let j=0;j<N;j++)for(let i=0;i<N;i++){
+     const x=(i+.5)/N,y=(j+.5)/N;
+     const r=Math.sqrt(((x-.515)/.34)**2+((y-.365)/.355)**2);
+     weights[j*N+i]=(1-smooth(.72,1,r))*(1-smooth(.60,.705,y));
+   }
+   ready=true;
+   if(active&&!reduced.matches){surface.hidden=false;render()}else neutral();
+ };
+ function render(){
+   const src=source.data,dst=output.data;
+   dst.set(src);
+   const angle=pose.x*.18, co=Math.cos(angle),si=Math.sin(angle);
+   const shiftX=pose.x*.012,shiftY=pose.y*.040;
+   // Smooth inverse mapping rotates around the neck, then applies a tiny expression warp.
+   for(let j=0;j<N;j++)for(let i=0;i<N;i++){
+      const idx=j*N+i, w=weights[idx]; if(w<.001)continue;
+      const x=(i+.5)/N,y=(j+.5)/N, px=x-.515-shiftX,py=y-.655-shiftY;
+      let u=x+(px*co+py*si+.515-x)*w;
+      let v=y+(-px*si+py*co+.655-y)*w;
+      // Cursor low: a subtle lip purse; high: a slight eyebrow lift.
+      const mx=u-.520,my=v-.477;
+      const mw=1-smooth(.25,1,Math.sqrt((mx/.115)**2+(my/.072)**2));
+      u+=mx*.36*pose.p*mw;
+      v-=my*.27*pose.p*mw;
+      const brow=Math.exp(-(((u-.515)/.155)**4)-(((v-.338)/.052)**2));
+      v+=.011*pose.b*brow;
+      const sx=cap(u*N-.5,0,N-1),sy=cap(v*N-.5,0,N-1);
+      const ix=Math.floor(sx),iy=Math.floor(sy),nx=Math.min(N-1,ix+1),ny=Math.min(N-1,iy+1);
+      const fx=sx-ix,fy=sy-iy, a=(iy*N+ix)*4,b=(iy*N+nx)*4,c=(ny*N+ix)*4,d=(ny*N+nx)*4;
+      for(let k=0;k<3;k++)dst[idx*4+k]=(src[a+k]*(1-fx)+src[b+k]*fx)*(1-fy)+(src[c+k]*(1-fx)+src[d+k]*fx)*fy;
+      dst[idx*4+3]=255;
+   }
+   context.putImageData(output,0,0);
+ }
+ function tick(){
+   raf=0;
+   if(reduced.matches){neutral();return}
+   for(const k of Object.keys(pose))pose[k]+=(target[k]-pose[k])*.17;
+   if(!active&&Object.values(pose).every(v=>Math.abs(v)<.001)){
+     for(const k of Object.keys(pose))pose[k]=0;
+     neutral();return;
+   }
+   surface.hidden=false;render();
+   if(Object.keys(pose).some(k=>Math.abs(target[k]-pose[k])>.0008)||!active)raf=requestAnimationFrame(tick);
+ }
+ function move(e){
+   if(reduced.matches||e.pointerType==='touch'||!ready)return;
+   const r=portrait.getBoundingClientRect();
+   const x=cap((e.clientX-r.left)/r.width*2-1,-1,1);
+   const y=cap((e.clientY-r.top)/r.height*2-1,-1,1);
+   active=true;target.x=x;target.y=y;
+   target.p=smooth(.15,.89,y);target.b=smooth(.12,.9,-y);
+   if(!raf)raf=requestAnimationFrame(tick);
+ }
+ function reset(){
+   active=false;for(const k of Object.keys(target))target[k]=0;
+   if(ready&&!raf&&!reduced.matches)raf=requestAnimationFrame(tick);
+ }
+ portrait.addEventListener('pointerenter',move);
+ portrait.addEventListener('pointermove',move);
+ portrait.addEventListener('pointerleave',reset);
+ portrait.addEventListener('pointercancel',reset);
+ window.addEventListener('blur',reset);
+ reduced.addEventListener('change',()=>{if(reduced.matches){cancelAnimationFrame(raf);raf=0;active=false;for(const k of Object.keys(target))target[k]=pose[k]=0;neutral();}});
+ window.addEventListener('portfolio-theme',prepare);
+ if(img.complete)prepare();else img.addEventListener('load',prepare,{once:true});
+})();
+
+// Cycle nine shuffled thoughts: two research jokes followed by one collaboration thought.
+(() => {
+ const portrait=document.querySelector('.profile-portrait'), bubble=document.getElementById('portrait-thought');
+ if(!portrait||!bubble)return;
+ const science=[
+   "My CuO/ZnO interface has better chemistry than my social life.",
+   "Neuromorphic devices: teaching materials to remember what I keep forgetting.",
+   "DFT: my electrons have been iterating longer than I’ve been sleeping.",
+   "CVD: when a little gas makes a whole new material. That's chemistry with ambition!",
+   "DC or RF sputtering? Either way, I like my films thin and my plasma stable.",
+   "Device fabrication: the art of making a tiny device and a giant mess of data."
+ ];
+ const collab=[
+   "Cute scientist seeking a lab position. Lab coat, curiosity and coffee included!",
+   "My research has room for new ideas and new collaborators. Let’s make something!",
+   "I reply faster than my SCF converges. Let’s start a collaboration!"
+ ];
+ let scienceDeck=[],collabDeck=[],lastScience=-1,lastCollab=-1,visit=0,hover=false,focused=false,touchOpen=false;
+ function shuffle(values,last){
+   const deck=values.map((_,i)=>i);
+   for(let i=deck.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[deck[i],deck[j]]=[deck[j],deck[i]]}
+   if(deck[deck.length-1]===last)[deck[0],deck[deck.length-1]]=[deck[deck.length-1],deck[0]];
+   return deck;
+ }
+ function next(){
+   // Precisely one collaboration thought in every three visits; no repeated thought within either deck.
+   if(visit++%3===2){
+     if(!collabDeck.length)collabDeck=shuffle(collab,lastCollab);
+     lastCollab=collabDeck.pop();bubble.textContent=collab[lastCollab];
+   }else{
+     if(!scienceDeck.length)scienceDeck=shuffle(science,lastScience);
+     lastScience=scienceDeck.pop();bubble.textContent=science[lastScience];
+   }
+   bubble.hidden=false;portrait.setAttribute('aria-describedby',bubble.id);
+ }
+ function hide(){if(!hover&&!focused&&!touchOpen){bubble.hidden=true;portrait.removeAttribute('aria-describedby')}}
+ portrait.addEventListener('pointerenter',e=>{if(e.pointerType==='touch')return;hover=true;touchOpen=false;next()});
+ portrait.addEventListener('pointerleave',e=>{if(e.pointerType==='touch')return;hover=false;hide()});
+ portrait.addEventListener('focus',()=>{focused=true;if(!hover&&!touchOpen)next()});
+ portrait.addEventListener('blur',()=>{focused=false;touchOpen=false;hide()});
+ portrait.addEventListener('pointerup',e=>{if(e.pointerType!=='touch')return;touchOpen=true;if(!focused)next()});
+ document.addEventListener('pointerdown',e=>{if(!portrait.contains(e.target)){touchOpen=false;hide()}});
+ portrait.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();next()}else if(e.key==='Escape'){bubble.hidden=true;portrait.removeAttribute('aria-describedby')}});
+})();
+
+(() => {
+ const toggle=document.getElementById('theme-toggle'),label=document.getElementById('theme-label');
+ function apply(mode){
+   lightTheme=mode==='light';
+   document.documentElement.dataset.theme=lightTheme?'light':'dark';
+   toggle.setAttribute('aria-pressed',String(lightTheme));
+   toggle.setAttribute('aria-label',lightTheme?'Switch to dark mode':'Switch to light mode');
+   label.textContent=lightTheme?'Dark':'Light';
+   for(let i=0;i<nodes.length;i++)nodes[i].color=(lightTheme?dayPalette:palette)[i%palette.length];
+   if(paused)draw(performance.now(),true);
+   window.dispatchEvent(new Event('portfolio-theme'));
+   try{localStorage.setItem('abhay-portfolio-theme',mode)}catch{}
+ }
+ let saved='dark';try{saved=localStorage.getItem('abhay-portfolio-theme')==='light'?'light':'dark'}catch{}
+ apply(saved);
+ toggle.addEventListener('click',()=>apply(lightTheme?'dark':'light'));
+})();
+</script></body></html>
